@@ -5,7 +5,7 @@
 const CONFIG = {
   url: 'https://fabqtjdxyfsxpmhbamtv.supabase.co',
   key: 'sb_publishable_Fwj2VIKjc0fMI801uDdKtA_r80RDSBd',
-  loginEmail: '' // ← the email of the Supabase user whose password is the PIN
+  loginEmail: 'meddyou@yahoo.com' // ← the email of the Supabase user whose password is the PIN
 };
 const sb = window.supabase.createClient(CONFIG.url, CONFIG.key, {auth: {persistSession: true, autoRefreshToken: true}});
 const BUCKET = 'car-photos';
