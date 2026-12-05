@@ -1,0 +1,15 @@
+# Free Supabase projects pause after a week with no activity.
+# This pings the database once a day so Mike's Automotive never falls asleep.
+name: Keep Supabase awake
+on:
+  schedule:
+    - cron: '17 14 * * *'
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -fsS -X POST "https://fabqtjdxyfsxpmhbamtv.supabase.co/rest/v1/rpc/keep_alive" \
+            -H "apikey: sb_publishable_Fwj2VIKjc0fMI801uDdKtA_r80RDSBd" \
+            -H "Content-Type: application/json" -d '{}'
